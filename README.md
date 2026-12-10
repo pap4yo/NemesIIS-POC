@@ -8,7 +8,7 @@
 
 ---
 
-##⚠️ **AVISO LEGAL — USO EXCLUSIVAMENTE EDUCATIVO Y EN ENTORNOS AUTORIZADOS**
+## ⚠️ **AVISO LEGAL — USO EXCLUSIVAMENTE EDUCATIVO Y EN ENTORNOS AUTORIZADOS**
 
 > Esta herramienta se distribuye **únicamente con fines de investigación en seguridad, auditoría y pruebas de penetración**.
 > El uso de esta herramienta contra sistemas sin **autorización explícita y por escrito** del propietario es **ilegal** en la mayoría de jurisdicciones y constituye un delito penal.
