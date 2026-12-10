@@ -441,7 +441,7 @@ def _tls_context(verify):
     if ctx is None:
         ctx = ssl.create_default_context()
         if not verify:
-            ctx.scan_hostname = False
+            ctx.check_hostname = False
             ctx.verify_mode = ssl.CERT_NONE
         _TLS_CONTEXT[bool(verify)] = ctx
     return ctx
